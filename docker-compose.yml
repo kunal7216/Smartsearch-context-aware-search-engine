@@ -1,0 +1,7 @@
+version: "3.8"
+services:
+  smartsearch-app:
+    build: .
+    container_name: smartsearch-context-aware-search-engine
+    ports:
+      - "8080:8080"
